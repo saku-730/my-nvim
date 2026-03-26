@@ -24,5 +24,8 @@ require("options")
 -- road keymaps
 require("keymaps")
 
+-- road lsp
+require("lsp")
+
 -- pluginsディレクトリ読み込み
 require("lazy").setup("plugins")
